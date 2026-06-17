@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vortex | The Circle-Centric Cinematic Cosmos</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Enter Vortex, a futuristic, circle-themed streaming platform. Experience premium sci-fi, action, and original series within an immersive, high-energy cinematic design system.">
+  <meta name="keywords" content="Vortex, streaming, movies, series, cinematic, futuristic, sci-fi, premium video, circle design">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Floating Canvas Particle Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Ambient Pulsing Red Glow Elements -->
+  <div class="global-ambient-glow glow-top-left"></div>
+  <div class="global-ambient-glow glow-bottom-right"></div>
+
+  <!-- Primary Application Wrapper -->
+  <div id="app-root">
+
+    <!-- Header Navigation -->
+    <header>
+      <div class="header-container">
+        
+        <!-- Animated Brand Logo -->
+        <a href="#/home" class="logo-wrap" id="logo-nav">
+          <div class="logo-orb-visual">
+            <div class="logo-circle-1"></div>
+            <div class="logo-circle-2"></div>
+          </div>
+          <span class="logo-text">VORTEX</span>
+        </a>
+
+        <!-- Burger Toggle for Mobile -->
+        <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle menu">☰</button>
+
+        <!-- Navigation Links -->
+        <nav>
+          <ul class="nav-menu" id="nav-menu">
+            <li class="nav-item active"><a href="#/home" class="nav-link">Cosmos</a></li>
+            <li class="nav-item"><a href="#/movies" class="nav-link">Movies</a></li>
+            <li class="nav-item"><a href="#/series" class="nav-link">Series</a></li>
+            <li class="nav-item"><a href="#/trending" class="nav-link">Trending</a></li>
+            <li class="nav-item"><a href="#/pricing" class="nav-link">Subscription</a></li>
+          </ul>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="nav-actions">
+          
+          <!-- Interactive Expanding Search Bar -->
+          <div class="search-container">
+            <div class="search-box-expand">
+              <button class="search-btn" aria-label="Search">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </button>
+              <input type="text" class="search-input-field" id="header-search-input" placeholder="Search cosmos...">
+            </div>
+          </div>
+
+          <!-- Watchlist Badge Counter Button -->
+          <a href="#/watchlist" class="watchlist-nav-btn" id="nav-watchlist-btn" title="View Watchlist">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <div class="watchlist-badge-count hide" id="nav-watchlist-count">0</div>
+          </a>
+
+          <!-- User Connection Profile (Guest/Pilot) -->
+          <button class="profile-bubble-btn" id="nav-profile-btn" title="Connect Coordinate">
+            <!-- Icon rendered dynamically based on Auth state -->
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+          
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Dynamic Main Page Container -->
+    <main id="page-container">
+      <!-- Dynamic views load here -->
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        
+        <!-- Logo & Pitch Panel -->
+        <div class="footer-logo-panel">
+          <a href="#/home" class="logo-wrap">
+            <div class="logo-orb-visual">
+              <div class="logo-circle-1"></div>
+              <div class="logo-circle-2"></div>
+            </div>
+            <span class="logo-text">VORTEX</span>
+          </a>
+          <p>Unifying storytelling through non-linear orbital dimensions. Experience high-energy streaming without boundaries.</p>
+        </div>
+
+        <!-- Navigation Matrix -->
+        <div class="footer-links-panel">
+          <ul class="footer-links-list">
+            <li><a href="#/home">Explore Cosmos</a></li>
+            <li><a href="#/movies">Movies Vault</a></li>
+            <li><a href="#/series">Series Universe</a></li>
+            <li><a href="#/trending">Trending Stream</a></li>
+          </ul>
+          <ul class="footer-links-list">
+            <li><a href="#/pricing">Subscription Plan</a></li>
+            <li><a href="#/watchlist">Your Gravity Well</a></li>
+            <li><a href="#/auth">Connect Terminal</a></li>
+            <li><a href="#/home">Legal Coordinates</a></li>
+          </ul>
+        </div>
+
+        <!-- Circular Newsletter Sign up -->
+        <div class="footer-newsletter-panel">
+          <h3>Synchronize Feed</h3>
+          <p>Subscribe to receive dispatch reports on new celestial titles floating into orbit.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Terminal synced. Newsletter coordinates recorded.'); this.reset();">
+            <input type="email" placeholder="Enter Email Comm..." required>
+            <button type="submit" class="newsletter-submit-btn" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom socials & credits -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Vortex dimensions. All rights reserved. Created in partnership with Antigravity AI.</p>
+        <div class="footer-socials">
+          <a href="#/home" class="social-icon-btn" aria-label="X">𝕏</a>
+          <a href="#/home" class="social-icon-btn" aria-label="Discord">👾</a>
+          <a href="#/home" class="social-icon-btn" aria-label="YouTube">📺</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript Scripts (CORS-Safe direct loading sequence) -->
+  <script src="js/data.js"></script>
+  <script src="js/components/ParticleBg.js"></script>
+  <script src="js/components/CircularCarousel.js"></script>
+  <script src="js/pages/Home.js"></script>
+  <script src="js/pages/Catalog.js"></script>
+  <script src="js/pages/Trending.js"></script>
+  <script src="js/pages/Detail.js"></script>
+  <script src="js/pages/Pricing.js"></script>
+  <script src="js/pages/Watchlist.js"></script>
+  <script src="js/pages/Auth.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
